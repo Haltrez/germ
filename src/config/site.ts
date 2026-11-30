@@ -97,6 +97,9 @@ export const DEMO_HOST_ALLOWLIST: readonly string[] = [
   'netent.com',
   // Hacksaw Gaming official demo server (build version resolved on click via version.json).
   'static-live.hacksawgaming.com',
+  // Thunderkick official demo launchers (linked from thunderkick.com game pages). Owner confirmed with Thunderkick on 2026-11-30 that embedding is allowed.
+  'forfun.thunderkick.com',
+  'ext-qa-gameservice.thunderkick.com',
 ];
 
 /** Analytics: none installed. Anything added here must only load after consent. */

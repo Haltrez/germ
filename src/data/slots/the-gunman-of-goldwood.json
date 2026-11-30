@@ -1,0 +1,43 @@
+{
+  "name": "The Gunman of Goldwood",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.31,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 7500,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 10
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "cascades",
+    "multipliers",
+    "wilds",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g83-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/09/BANNER_1920x1080-8.jpg",
+  "thumbnail": {
+    "src": "/thumbs/the-gunman-of-goldwood.webp",
+    "alt": "The Gunman of Goldwood Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/the-gunman-of-goldwood/"
+  ],
+  "lastVerified": "2026-11-30"
+}

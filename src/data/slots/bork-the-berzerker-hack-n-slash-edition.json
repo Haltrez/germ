@@ -1,0 +1,36 @@
+{
+  "name": "Børk the Berzerker Hack ‘N’ Slash Edition",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 97.3,
+  "volatility": "TODO",
+  "maxWinMultiplier": 2100,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "expanding-symbols",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-berzerker-a&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_Bork.jpg",
+  "thumbnail": {
+    "src": "/thumbs/bork-the-berzerker-hack-n-slash-edition.webp",
+    "alt": "Børk the Berzerker Hack ‘N’ Slash Edition Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/bork-the-berzerker-hack-n-slash-edition/"
+  ],
+  "lastVerified": "2026-11-30"
+}

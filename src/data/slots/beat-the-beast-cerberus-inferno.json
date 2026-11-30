@@ -1,0 +1,41 @@
+{
+  "name": "Beat the Beast: Cerberus’ Inferno",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.15,
+  "volatility": "very-high",
+  "volatilityNote": "Very high",
+  "maxWinMultiplier": 6666,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 9
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "wilds",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g32&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_cerberus.jpg",
+  "thumbnail": {
+    "src": "/thumbs/beat-the-beast-cerberus-inferno.webp",
+    "alt": "Beat the Beast: Cerberus’ Inferno Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/beat-the-beast-cerberus-inferno/"
+  ],
+  "lastVerified": "2026-11-30"
+}

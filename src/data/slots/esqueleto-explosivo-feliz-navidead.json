@@ -1,0 +1,39 @@
+{
+  "name": "Esqueleto Explosivo: Feliz Navidead",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.22,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 7500,
+  "reels": 5,
+  "rows": 5,
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "cascades",
+    "multipliers",
+    "cluster-pays",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g97-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2025/08/BANNER_1920x1080-3.jpg",
+  "thumbnail": {
+    "src": "/thumbs/esqueleto-explosivo-feliz-navidead.webp",
+    "alt": "Esqueleto Explosivo: Feliz Navidead Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/esqueleto-explosivo-feliz-navidead/"
+  ],
+  "lastVerified": "2026-11-30"
+}

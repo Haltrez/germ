@@ -1,0 +1,36 @@
+{
+  "name": "Crush the Crown",
+  "provider": "thunderkick",
+  "releaseDate": "2027-01-15",
+  "rtp": "TODO",
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 5000,
+  "reels": 5,
+  "rows": 4,
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "cluster-pays",
+    "expanding-symbols"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": null,
+  "demoSource": "none",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2026/11/BANNER_RELEASEDATE_1920x1080_cc-1.jpg",
+  "thumbnail": {
+    "src": "/thumbs/crush-the-crown.webp",
+    "alt": "Crush the Crown Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/crush-the-crown/"
+  ],
+  "lastVerified": "2026-11-30"
+}

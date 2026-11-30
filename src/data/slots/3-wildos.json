@@ -1,0 +1,42 @@
+{
+  "name": "3 Wildos",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.2,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 5000,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 9
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "wilds",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g100-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2025/12/BANNER_1920x1080_3wildos-100thgame.jpg",
+  "thumbnail": {
+    "src": "/thumbs/3-wildos.webp",
+    "alt": "3 Wildos Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/3-wildos/"
+  ],
+  "lastVerified": "2026-11-30"
+}

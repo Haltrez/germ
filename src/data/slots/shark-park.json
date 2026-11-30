@@ -1,0 +1,38 @@
+{
+  "name": "Shark Park",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.14,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 10000,
+  "reels": "TODO",
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "cluster-pays",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g115-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2026/08/BANNER_1920x1080_SharkPark.jpg",
+  "thumbnail": {
+    "src": "/thumbs/shark-park.webp",
+    "alt": "Shark Park Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/shark-park/"
+  ],
+  "lastVerified": "2026-11-30"
+}

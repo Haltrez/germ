@@ -1,0 +1,41 @@
+{
+  "name": "Split Happens",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.16,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 3000,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 10
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g85-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/09/BANNER_1920x1080-10.jpg",
+  "thumbnail": {
+    "src": "/thumbs/split-happens.webp",
+    "alt": "Split Happens Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/split-happens/"
+  ],
+  "lastVerified": "2026-11-30"
+}

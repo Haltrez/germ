@@ -1,0 +1,40 @@
+{
+  "name": "Babushkas",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 95.8,
+  "volatility": "low",
+  "volatilityNote": "Low",
+  "maxWinMultiplier": 390,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 17
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g5&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_babushkas-1.jpg",
+  "thumbnail": {
+    "src": "/thumbs/babushkas.webp",
+    "alt": "Babushkas Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/babushkas/"
+  ],
+  "lastVerified": "2026-11-30"
+}

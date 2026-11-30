@@ -1,0 +1,40 @@
+{
+  "name": "Frog Grog",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.1,
+  "volatility": "low",
+  "volatilityNote": "Low",
+  "maxWinMultiplier": 1616,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 23
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g8&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_frog-grog-1.jpg",
+  "thumbnail": {
+    "src": "/thumbs/frog-grog.webp",
+    "alt": "Frog Grog Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/frog-grog/"
+  ],
+  "lastVerified": "2026-11-30"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Carnival Queen – Reborn",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.16,
+  "volatility": "medium",
+  "volatilityNote": "Medium",
+  "maxWinMultiplier": 22700,
+  "reels": 6,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "cascades",
+    "multipliers",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g78-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/04/BANNER_1920x1080_carnival-queen.jpg",
+  "thumbnail": {
+    "src": "/thumbs/carnival-queen-reborn.webp",
+    "alt": "Carnival Queen – Reborn Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/carnival-queen-reborn/"
+  ],
+  "lastVerified": "2026-11-30"
+}

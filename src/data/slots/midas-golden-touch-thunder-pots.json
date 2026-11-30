@@ -1,0 +1,43 @@
+{
+  "name": "Midas Golden Touch: Thunder Pots",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.22,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 10100,
+  "reels": 5,
+  "rows": 3,
+  "winLines": {
+    "type": "lines",
+    "count": 15
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "wilds",
+    "respins",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g112-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2026/05/BANNER_1920x1080_MidasPots.jpg",
+  "thumbnail": {
+    "src": "/thumbs/midas-golden-touch-thunder-pots.webp",
+    "alt": "Midas Golden Touch: Thunder Pots Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/midas-golden-touch-thunder-pots/"
+  ],
+  "lastVerified": "2026-11-30"
+}

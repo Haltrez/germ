@@ -1,0 +1,41 @@
+{
+  "name": "Tiger Rush",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.3,
+  "volatility": "medium",
+  "volatilityNote": "Medium",
+  "maxWinMultiplier": 1783,
+  "reels": "TODO",
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 1025
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "expanding-symbols",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g18&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_Tiger.jpg",
+  "thumbnail": {
+    "src": "/thumbs/tiger-rush.webp",
+    "alt": "Tiger Rush Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/tiger-rush/"
+  ],
+  "lastVerified": "2026-11-30"
+}

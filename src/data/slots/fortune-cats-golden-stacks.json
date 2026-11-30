@@ -1,0 +1,36 @@
+{
+  "name": "Fortune Cats Golden Stacks!!",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.14,
+  "volatility": "TODO",
+  "maxWinMultiplier": 2500,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 40120
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g47-96&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/BANNER_1920x1080.jpg",
+  "thumbnail": {
+    "src": "/thumbs/fortune-cats-golden-stacks.webp",
+    "alt": "Fortune Cats Golden Stacks!! Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/fortune-cats-golden-stacks/"
+  ],
+  "lastVerified": "2026-11-30"
+}

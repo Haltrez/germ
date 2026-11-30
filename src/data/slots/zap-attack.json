@@ -1,0 +1,42 @@
+{
+  "name": "Zap Attack!",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.15,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 5000,
+  "reels": 5,
+  "rows": 5,
+  "winLines": {
+    "type": "lines",
+    "count": 25
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "expanding-symbols",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g66-96&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/BANNER_1920x1080-6.jpg",
+  "thumbnail": {
+    "src": "/thumbs/zap-attack.webp",
+    "alt": "Zap Attack! Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/zap-attack/"
+  ],
+  "lastVerified": "2026-11-30"
+}

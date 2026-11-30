@@ -1,0 +1,38 @@
+{
+  "name": "Well of wonders",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.1,
+  "volatility": "low",
+  "volatilityNote": "Low",
+  "maxWinMultiplier": 2280,
+  "reels": 7,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "wilds",
+    "respins"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g9&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_wellofwonders.jpg",
+  "thumbnail": {
+    "src": "/thumbs/well-of-wonders.webp",
+    "alt": "Well of wonders Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/well-of-wonders/"
+  ],
+  "lastVerified": "2026-11-30"
+}

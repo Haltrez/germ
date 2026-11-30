@@ -1,0 +1,40 @@
+{
+  "name": "Barber Shop Uncut",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 97.0,
+  "volatility": "medium",
+  "volatilityNote": "Medium",
+  "maxWinMultiplier": 2355,
+  "reels": 15,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 40
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "respins"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-barbershop-a&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_barbershop.jpg",
+  "thumbnail": {
+    "src": "/thumbs/barber-shop-uncut.webp",
+    "alt": "Barber Shop Uncut Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/barber-shop-uncut/"
+  ],
+  "lastVerified": "2026-11-30"
+}

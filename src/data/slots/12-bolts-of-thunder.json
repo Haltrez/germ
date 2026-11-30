@@ -1,0 +1,40 @@
+{
+  "name": "12 Bolts of Thunder",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.15,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 30000,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 20
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g70-96&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2023/12/12-bolts-of-thunder_BANNER_1920x1080.jpg",
+  "thumbnail": {
+    "src": "/thumbs/12-bolts-of-thunder.webp",
+    "alt": "12 Bolts of Thunder Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/12-bolts-of-thunder/"
+  ],
+  "lastVerified": "2026-11-30"
+}

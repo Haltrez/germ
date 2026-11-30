@@ -1,0 +1,40 @@
+{
+  "name": "Pan’s Arcadia",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.1,
+  "volatility": "very-high",
+  "volatilityNote": "Very High",
+  "maxWinMultiplier": 4320,
+  "reels": 6,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 13
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "wilds",
+    "respins"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g98-96&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2025/10/BANNER_1920x1080-1.jpg",
+  "thumbnail": {
+    "src": "/thumbs/pans-arcadia.webp",
+    "alt": "Pan’s Arcadia Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/pans-arcadia/"
+  ],
+  "lastVerified": "2026-11-30"
+}

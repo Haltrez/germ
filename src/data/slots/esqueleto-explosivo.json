@@ -1,0 +1,40 @@
+{
+  "name": "Esqueleto Explosivo®",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.0,
+  "volatility": "low",
+  "volatilityNote": "Low",
+  "maxWinMultiplier": 700,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 17
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-esqueleto-a&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2016/09/ee1_BANNER_1920x1080.jpg",
+  "thumbnail": {
+    "src": "/thumbs/esqueleto-explosivo.webp",
+    "alt": "Esqueleto Explosivo® Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/esqueleto-explosivo/"
+  ],
+  "lastVerified": "2026-11-30"
+}

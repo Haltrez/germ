@@ -1,0 +1,39 @@
+{
+  "name": "Esqueleto Explosivo 2 – Reborn",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.13,
+  "volatility": "medium",
+  "volatilityNote": "Medium",
+  "maxWinMultiplier": 5000,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "bonus-buy",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g54-96&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2023/04/BANNER_1920x1080_ee2-v2.jpg",
+  "thumbnail": {
+    "src": "/thumbs/esqueleto-explosivo-2-reborn.webp",
+    "alt": "Esqueleto Explosivo 2 – Reborn Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/esqueleto-explosivo-2-reborn/"
+  ],
+  "lastVerified": "2026-11-30"
+}

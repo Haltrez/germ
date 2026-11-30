@@ -1,0 +1,37 @@
+{
+  "name": "Rex the Hunt!",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.16,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 4000,
+  "reels": 6,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g59-96&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2022/11/rex-the-hunt_BANNER_1920x1080.jpg",
+  "thumbnail": {
+    "src": "/thumbs/rex-the-hunt.webp",
+    "alt": "Rex the Hunt! Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/rex-the-hunt/"
+  ],
+  "lastVerified": "2026-11-30"
+}

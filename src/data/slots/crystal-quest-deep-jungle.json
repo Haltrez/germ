@@ -1,0 +1,37 @@
+{
+  "name": "Crystal Quest: Deep Jungle",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.14,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 15000,
+  "reels": 6,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "cascades",
+    "multipliers"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g40&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2020/09/CQ-deep-jungle_BANNER_1920x1080.jpg",
+  "thumbnail": {
+    "src": "/thumbs/crystal-quest-deep-jungle.webp",
+    "alt": "Crystal Quest: Deep Jungle Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/crystal-quest-deep-jungle/"
+  ],
+  "lastVerified": "2026-11-30"
+}

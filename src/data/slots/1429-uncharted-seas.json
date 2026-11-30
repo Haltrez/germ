@@ -1,0 +1,41 @@
+{
+  "name": "1429 Uncharted Seas®",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 98.6,
+  "volatility": "low",
+  "volatilityNote": "Low",
+  "maxWinMultiplier": 670,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 25
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "expanding-symbols",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-uncharted&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_Uncharted-1.jpg",
+  "thumbnail": {
+    "src": "/thumbs/1429-uncharted-seas.webp",
+    "alt": "1429 Uncharted Seas® Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/1429-uncharted-seas/"
+  ],
+  "lastVerified": "2026-11-30"
+}

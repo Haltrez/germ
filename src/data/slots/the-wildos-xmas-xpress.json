@@ -1,0 +1,42 @@
+{
+  "name": "The Wildos: Xmas Xpress",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.19,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 10000,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 20
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "wilds",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://ext-qa-gameservice.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g113-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2026/09/BANNER_RELEASEDATE_1920x1080_TWXX.jpg",
+  "thumbnail": {
+    "src": "/thumbs/the-wildos-xmas-xpress.webp",
+    "alt": "The Wildos: Xmas Xpress Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/the-wildos-xmas-xpress/"
+  ],
+  "lastVerified": "2026-11-30"
+}

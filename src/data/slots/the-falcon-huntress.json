@@ -1,0 +1,41 @@
+{
+  "name": "The Falcon Huntress",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.1,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 10052,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 9
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "expanding-symbols",
+    "retrigger"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g15&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_falcon.jpg",
+  "thumbnail": {
+    "src": "/thumbs/the-falcon-huntress.webp",
+    "alt": "The Falcon Huntress Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/the-falcon-huntress/"
+  ],
+  "lastVerified": "2026-11-30"
+}

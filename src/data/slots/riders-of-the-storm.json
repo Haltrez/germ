@@ -1,0 +1,38 @@
+{
+  "name": "Riders of the Storm",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": "TODO",
+  "volatility": "very-high",
+  "volatilityNote": "Very high",
+  "maxWinMultiplier": 26426,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "walking-wilds",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g25&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_riders.jpg",
+  "thumbnail": {
+    "src": "/thumbs/riders-of-the-storm.webp",
+    "alt": "Riders of the Storm Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/riders-of-the-storm/"
+  ],
+  "lastVerified": "2026-11-30"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Rocket Fellas Inc.",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 96.1,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 7325,
+  "reels": 5,
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 30
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "sticky-wilds",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g20&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2024/07/Banner_rocketfellas.jpg",
+  "thumbnail": {
+    "src": "/thumbs/rocket-fellas-inc.webp",
+    "alt": "Rocket Fellas Inc. Spielautomat"
+  },
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/rocket-fellas-inc/"
+  ],
+  "lastVerified": "2026-11-30"
+}
