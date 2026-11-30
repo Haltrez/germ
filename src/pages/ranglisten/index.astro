@@ -25,5 +25,6 @@ const lists = await Promise.all(RANKINGS.map(async (r) => ({ r, top: (await rank
         </div>
       ))}
     </div>
+    <p class="mt-8 max-w-3xl text-muted">Alle Spiele mit Herstellerangaben, auch zum Herunterladen: <a href="/daten/rtp-max-win/" class="font-semibold text-gold-300 underline">RTP- und Max-Win-Datensatz</a> · <a href="/rtp/" class="font-semibold text-gold-300 underline">RTP-Versionen im Vergleich</a></p>
   </section>
 </BaseLayout>

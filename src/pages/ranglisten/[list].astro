@@ -19,6 +19,7 @@ const isNew = r.slug === 'neue-slots';
     <h1 class="mt-3 text-3xl font-extrabold text-fg sm:text-5xl">{r.h1}</h1>
     <p class="mt-4 max-w-3xl text-muted">{r.intro}</p>
     <p class="mt-3 max-w-3xl rounded-xl border border-line bg-ink-900/60 p-4 text-sm text-muted">{r.note}</p>
+    <p class="mt-3 text-sm text-subtle"><a href={`/ranglisten/${r.slug}.csv`} class="font-semibold text-gold-300 underline" download>Liste als CSV herunterladen</a> · Alle Spiele: <a href="/daten/rtp-max-win/" class="underline">RTP- und Max-Win-Datensatz</a></p>
     <div class="mt-8 overflow-x-auto rounded-2xl border border-line">
       <table class="w-full min-w-[34rem] text-left text-sm">
         <thead class="bg-ink-900 text-xs uppercase tracking-wider text-subtle">

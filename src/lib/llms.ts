@@ -25,6 +25,8 @@ export async function llmsIndex() {
   L.push(`- [Alle Spielautomaten](${u('/spielautomaten/')}): ${slots.length.toLocaleString('de-DE')} Slots mit Demo, RTP, Volatilität und Maximalgewinn`);
   L.push(`- [Slots von A bis Z](${u('/spielautomaten/a-z/')}): vollständiges Verzeichnis`);
   for (const r of RANKINGS) L.push(`- [${r.h1}](${u(`/ranglisten/${r.slug}/`)}): Top 50 aus Herstellerdaten`);
+  L.push(`- [RTP- und Max-Win-Datensatz](${u('/daten/rtp-max-win/')}): alle Spiele mit RTP-Versionen und Maximalgewinn laut Hersteller, CSV: ${u('/daten/rtp-max-win.csv')}`);
+  L.push(`- [RTP-Versionen im Vergleich](${u('/rtp/')}): Slots, die der Hersteller in mehreren Auszahlungsquoten anbietet`);
   L.push(`- [Hersteller](${u('/hersteller/')}): ${providers.map((p) => p.data.name).join(', ')}`, '');
   L.push('## Kostenlose Tischspiele', '');
   for (const g of TABLE_GAMES) L.push(`- [${g.name}](${u(`/tischspiele/${g.slug}/`)}): ${g.short}`);

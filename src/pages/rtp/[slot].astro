@@ -1,0 +1,147 @@
+---
+/** "<Slot> RTP: alle Versionen im Vergleich" – only for games whose maker publishes several RTP versions. */
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Faq from '../../components/ui/Faq.astro';
+import { getSlotViews, maxWinText, volatilityText, type SlotView } from '../../lib/slots.ts';
+import { RTP_PAGES, rtpPagePath, hasRtpPage, rtpVersions, toRow, citation, pct } from '../../lib/rtpdata.ts';
+import { faqSchema } from '../../lib/schema.ts';
+import { formatDateDE } from '../../lib/i18n/de.ts';
+
+export const getStaticPaths = (() => RTP_PAGES.map((slot) => ({ params: { slot }, props: { slug: slot } }))) satisfies GetStaticPaths;
+const all = await getSlotViews();
+const v = all.find((x) => x.id === Astro.props.slug) as SlotView;
+const s = v.data;
+const row = toRow(v);
+const vers = rtpVersions(v);
+const n = vers.length;
+const hi = vers[0];
+const lo = vers[n - 1];
+const prov = row.providerName;
+const NUM = ['null', 'eine', 'zwei', 'drei', 'vier', 'fünf', 'sechs'];
+const nWord = NUM[n] ?? String(n);
+const eur = (x: number) => `${x.toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
+const list = `${vers.slice(0, -1).map((x) => pct(x)).join(', ')} und ${pct(lo)}`;
+const gap = hi - lo;
+const stand = row.lastVerified;
+
+const fit = (...c: string[]) => c.find((t) => t.length <= 60) ?? c[c.length - 1];
+const title = fit(`${s.name} RTP: alle Versionen im Vergleich`, `${s.name} RTP: alle Versionen`, `${s.name} RTP`);
+const descFull = `${s.name} gibt es in ${nWord} RTP-Versionen von ${pct(lo)} bis ${pct(hi)}. Alle Werte laut ${prov}, mit Hausvorteil und Rückfluss je 100 € Einsatz.`;
+const description = descFull.length <= 155 ? descFull : `${s.name}: ${nWord} RTP-Versionen von ${pct(lo)} bis ${pct(hi)} laut ${prov}, mit Hausvorteil im Vergleich.`;
+const path = rtpPagePath(v.id);
+
+// Other games from the same maker with several published versions; own pages first.
+const siblings = all
+  .filter((x) => x.id !== v.id && x.data.provider === s.provider && rtpVersions(x).length > 1)
+  .sort((a, b) => Number(hasRtpPage(b.id)) - Number(hasRtpPage(a.id)) || rtpVersions(b)[0] - rtpVersions(a)[0])
+  .slice(0, 10);
+const bonusBuy = s.features.includes('bonus-buy');
+
+const faq = [
+  { q: `Welchen RTP hat ${s.name}?`, a: `${prov} veröffentlicht für ${s.name} ${nWord} Versionen: ${list}. Welche davon läuft, entscheidet die Spielothek, die das Spiel anbietet.` },
+  { q: `Welche RTP-Version von ${s.name} ist die beste für Spieler?`, a: `Die Version mit ${pct(hi)}. Sie behält auf lange Sicht ${pct(100 - hi)} der Einsätze ein, die niedrigste Version ${pct(100 - lo)}. Bei 1.000 Spins zu je 1 € sind das theoretisch ${eur(gap * 10)} Unterschied. Einzelne Sitzungen können wegen der Volatilität stark davon abweichen.` },
+  { q: `Wie erkenne ich, welche Version gerade läuft?`, a: `Öffne im Spiel das Info- oder Regelmenü. Dort steht in aller Regel die theoretische Auszahlungsquote der geladenen Version. Prüfe den Wert vor dem ersten Einsatz.` },
+  { q: `Hat die kostenlose Demo denselben RTP?`, a: `Die Demo auf unserer Seite lädt der Server von ${prov}. Welche Version dort läuft, zeigen die Spielregeln der Demo. Gewinne und Verluste in der Demo haben keinen echten Wert.` },
+  { q: `Ändert sich der Maximalgewinn je nach RTP-Version?`, a: `${prov} nennt für ${s.name} einen Maximalgewinn von ${maxWinText(s)}. Getrennte Werte je Version veröffentlicht der Hersteller nicht.` },
+];
+---
+<BaseLayout title={title} description={description} breadcrumbs={[{ name: 'RTP-Versionen', href: '/rtp/' }, { name: s.name, href: path }]} jsonLd={[faqSchema(faq)]}>
+  <section class="container-site pt-8">
+    <p class="eyebrow">RTP-Versionen · {prov}</p>
+    <h1 class="mt-3 text-3xl font-extrabold text-fg sm:text-5xl">{s.name} RTP: alle Versionen im Vergleich</h1>
+    <p class="mt-4 max-w-3xl text-lg text-muted">
+      <strong class="text-fg">{s.name} gibt es laut {prov} in {nWord} RTP-Versionen: {list}.</strong>
+      Die Spielothek wählt, welche Version sie einsetzt. Zwischen der höchsten und der niedrigsten Version liegen
+      {' '}{gap.toLocaleString('de-DE', { maximumFractionDigits: 2 })} Prozentpunkte.
+    </p>
+
+    <div class="mt-8 overflow-x-auto rounded-2xl border border-line">
+      <table class="w-full min-w-[34rem] text-left text-sm">
+        <caption class="sr-only">RTP-Versionen von {s.name}</caption>
+        <thead class="bg-ink-900 text-xs uppercase tracking-wider text-subtle">
+          <tr><th class="px-3 py-3">Version</th><th class="px-3 py-3">RTP</th><th class="px-3 py-3">Hausvorteil</th><th class="px-3 py-3">Rückfluss je 100 € Einsatz</th><th class="px-3 py-3">Mehr Verlust je 1.000 Spins à 1 €</th></tr>
+        </thead>
+        <tbody>
+          {vers.map((x, i) => (
+            <tr class="border-t border-line">
+              <td class="px-3 py-3 text-muted">{i === 0 ? 'höchste' : i === n - 1 ? 'niedrigste' : `${i + 1}.`}</td>
+              <td class="px-3 py-3 font-display text-lg font-bold text-fg">{pct(x)}</td>
+              <td class="px-3 py-3 text-muted">{pct(100 - x)}</td>
+              <td class="px-3 py-3 text-muted">{eur(x)}</td>
+              <td class="px-3 py-3 text-muted">{i === 0 ? '–' : `+${eur((hi - x) * 10)}`}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 max-w-3xl text-sm text-subtle">
+      {citation(formatDateDE(stand))}. Quelle: <a href={row.sourceUrl} rel="nofollow noopener" target="_blank" class="underline">offizielle Spielseite von {prov}</a>.
+      Rückfluss und Verlust sind theoretische Langzeitwerte, keine Vorhersage für eine Sitzung.
+    </p>
+
+    <div class="prose-site mt-12">
+      <h2>Was die RTP-Versionen von {s.name} bedeuten</h2>
+      <p>
+        Der <a href="/glossar/rtp/">RTP</a> gibt an, welcher Anteil der Einsätze über sehr viele Runden wieder ausgezahlt wird.
+        Bei {pct(hi)} sind das von 100 € Einsatz im Schnitt {eur(hi)}, bei {pct(lo)} nur {eur(lo)}. Spielmechanik, Symbole und
+        Bonusrunden sind in allen Versionen gleich. Der Hersteller passt die Gewinnwahrscheinlichkeiten an, damit die
+        Quote am Ende stimmt.
+      </p>
+      <p>
+        {s.name} hat eine Volatilität von {volatilityText(s)} und einen Maximalgewinn von {maxWinText(s)}. Bei so
+        schwankenden Spielen sagt der RTP wenig über eine einzelne Sitzung aus: Lange Phasen ohne Gewinn sind normal, und der
+        Unterschied zwischen den Versionen zeigt sich erst über tausende Spins. Mit dem <a href="/tools/rtp-rechner/">RTP-Rechner</a>
+        {' '}kannst du den erwarteten Verlust für dein eigenes Budget ausrechnen.
+      </p>
+
+      <h2>Welche Version läuft bei deiner Spielothek?</h2>
+      <p>
+        Die Anbieter mit deutscher Erlaubnis veröffentlichen nicht zentral, welche Version sie einsetzen. Wir führen deshalb
+        keine Liste nach Spielotheken, sondern zeigen nur die Werte, die {prov} selbst nennt. So prüfst du es selbst:
+      </p>
+      <ol>
+        <li>Öffne {s.name} bei deiner Spielothek, ohne zu setzen.</li>
+        <li>Öffne das Info- oder Regelmenü im Spiel.</li>
+        <li>Suche die Angabe zur theoretischen Auszahlungsquote (RTP) und vergleiche sie mit der Tabelle oben.</li>
+      </ol>
+      <p>
+        In Deutschland zahlen Online-Spielotheken eine Einsatzsteuer von 5,3 % auf jeden Einsatz. Das ist ein Kostenfaktor für die
+        Anbieter, macht aber keine bestimmte Version zur Pflicht.{bonusBuy && ' Den Bonuskauf, den es in anderen Ländern gibt, darfst du in Deutschland nicht nutzen: Er ist hier verboten.'}
+        {' '}Höchsteinsatz ist 1 € pro Spin.
+      </p>
+
+      <h2>{s.name} kostenlos testen</h2>
+      <p>
+        Auf der <a href={v.path}>{s.name} Slot-Seite</a> kannst du die offizielle Demo ohne Anmeldung spielen und dir alle
+        Spieldaten ansehen. Die Demo läuft mit Spielgeld ohne echten Wert.
+      </p>
+    </div>
+
+    {siblings.length > 0 && (
+      <section class="mt-12" aria-labelledby="sib">
+        <h2 id="sib" class="text-2xl font-bold text-fg">Weitere {prov} Slots mit mehreren RTP-Versionen</h2>
+        <div class="mt-4 overflow-x-auto rounded-2xl border border-line">
+          <table class="w-full min-w-[30rem] text-left text-sm">
+            <thead class="bg-ink-900 text-xs uppercase tracking-wider text-subtle"><tr><th class="px-3 py-3">Slot</th><th class="px-3 py-3">Versionen</th><th class="px-3 py-3">Spanne</th></tr></thead>
+            <tbody>
+              {siblings.map((x) => { const r = rtpVersions(x); return (
+                <tr class="border-t border-line">
+                  <td class="px-3 py-3"><a href={hasRtpPage(x.id) ? rtpPagePath(x.id) : x.path} class="font-semibold text-fg hover:text-gold-300 hover:underline">{x.data.name}</a></td>
+                  <td class="px-3 py-3 text-muted">{r.length}</td>
+                  <td class="px-3 py-3 text-muted">{pct(r[r.length - 1])} – {pct(r[0])}</td>
+                </tr>
+              ); })}
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-sm text-subtle">Alle Spiele mit Herstellerdaten findest du im <a href="/daten/rtp-max-win/" class="underline">RTP- und Max-Win-Datensatz</a> (auch als CSV).</p>
+      </section>
+    )}
+
+    <div class="mt-14 max-w-4xl"><Faq items={faq} title={`Häufige Fragen zum RTP von ${s.name}`} /></div>
+    <p class="mt-8 max-w-3xl text-sm text-subtle">
+      Glücksspiel ab 18. Spiel nur mit Geld, das du entbehren kannst. Hilfe und Selbsttest: <a href="/verantwortungsvoll-spielen/" class="underline">Verantwortungsvoll spielen</a>.
+    </p>
+  </section>
+</BaseLayout>
