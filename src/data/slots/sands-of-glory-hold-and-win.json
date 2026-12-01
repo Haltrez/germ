@@ -1,0 +1,45 @@
+{
+  "name": "Sands of Glory Hold and Win",
+  "provider": "bgaming",
+  "releaseDate": "2027-01-11",
+  "rtp": 97,
+  "volatility": "high",
+  "volatilityNote": "medium-high",
+  "maxWinMultiplier": 5000,
+  "hitRate": 4.67,
+  "freeSpinsRate": 301,
+  "reels": "TODO",
+  "rows": "TODO",
+  "winLines": {
+    "type": "lines",
+    "count": 25
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "bonus-buy",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://demo.bgaming-network.com/play/SandsOfGloryHoldAndWin/FUN?server=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "BGaming",
+  "demoLicenseNote": "Offizielle Demo von BGaming, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://bgaming.com/wp-content/uploads/2026/11/Sands-of-Glory-Hold-and-Win_1020x1280-1.webp",
+  "sourceUrls": [
+    "https://bgaming.com/games/sands-of-glory-hold-and-win"
+  ],
+  "lastVerified": "2026-12-01",
+  "thumbnail": {
+    "src": "/thumbs/sands-of-glory-hold-and-win.webp",
+    "alt": "Sands of Glory Hold and Win Spielautomat"
+  }
+}

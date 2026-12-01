@@ -1,0 +1,46 @@
+{
+  "name": "Le Gift Grabber",
+  "provider": "hacksaw-gaming",
+  "releaseDate": "2026-11-26",
+  "rtp": [
+    96,
+    94,
+    92,
+    86
+  ],
+  "volatility": "TODO",
+  "maxWinMultiplier": 15000,
+  "reels": "TODO",
+  "rows": "TODO",
+  "winLines": {
+    "type": "cluster"
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "cluster-pays"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://static-live.hacksawgaming.com/2811/{version}/index.html?language=de&channel=desktop&gameid=2811&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "demoVersionUrl": "https://static-live.hacksawgaming.com/2811/version.json",
+  "demoSource": "official-provider",
+  "demoSourceName": "Hacksaw Gaming",
+  "demoLicenseNote": "Offizielle Demo von Hacksaw Gaming, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "sourceUrls": [
+    "https://www.hacksawgaming.com/games/le-gift-grabber"
+  ],
+  "lastVerified": "2026-12-01",
+  "thumbSource": "https://www-live.hacksawgaming.com/casino_thumbnails/2811_hero_Background16x9 (20).jpg",
+  "thumbLogo": "https://www-live.hacksawgaming.com/casino_thumbnails/2811_logo_Logo_800width (21).png",
+  "thumbnail": {
+    "src": "/thumbs/le-gift-grabber.webp",
+    "alt": "Le Gift Grabber Spielautomat"
+  }
+}
