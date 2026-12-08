@@ -1,0 +1,39 @@
+{
+  "name": "Dirty Deeds",
+  "provider": "thunderkick",
+  "releaseDate": "2027-01-29",
+  "rtp": 94.23,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 10000,
+  "reels": 7,
+  "rows": 7,
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "cascades",
+    "multipliers",
+    "cluster-pays",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://ext-qa-gameservice.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g121-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2026/11/BANNER_RELEASEDATE2_1920x1080_dd.jpg",
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/dirty-deeds/"
+  ],
+  "lastVerified": "2026-12-08",
+  "thumbnail": {
+    "src": "/thumbs/dirty-deeds.webp",
+    "alt": "Dirty Deeds Spielautomat"
+  }
+}

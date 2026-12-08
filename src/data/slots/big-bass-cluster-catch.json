@@ -1,0 +1,40 @@
+{
+  "name": "Big Bass Cluster Catch",
+  "provider": "pragmatic-play",
+  "releaseDate": "TODO",
+  "rtp": 96.52,
+  "volatility": "TODO",
+  "maxWinMultiplier": "TODO",
+  "reels": "TODO",
+  "rows": "TODO",
+  "grid": "2×2",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "cluster-pays",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10bbcluster&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lang=de&cur=EUR",
+  "demoSource": "official-provider",
+  "demoSourceName": "Pragmatic Play",
+  "demoLicenseNote": "Offizielle Demo von Pragmatic Play, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.pragmaticplay.com/wp-content/uploads/2026/12/Big-Bass-Cluster-Catch_339x180.png",
+  "sourceUrls": [
+    "https://www.pragmaticplay.com/en/games/big-bass-cluster-catch/"
+  ],
+  "lastVerified": "2026-12-08",
+  "thumbnail": {
+    "src": "/thumbs/big-bass-cluster-catch.webp",
+    "alt": "Big Bass Cluster Catch Spielautomat"
+  }
+}
