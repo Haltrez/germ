@@ -43,9 +43,14 @@ for u in urls:
     if vol in VOL:
         g['volatility'] = VOL[vol]
         g['volatilityNote'] = det['volatility']
-    mx = re.sub(r'[^\d]', '', det.get('max exposure', ''))
-    if mx:
-        g['maxWin'] = int(mx)
+    raw = det.get('max exposure', '')
+    dm = re.match(r'^\s*(\d+),(\d{1,2})\s*x?\s*$', raw, re.I)  # decimal comma, e.g. "8708,9" = 8,708.9x
+    if dm:
+        g['maxWin'] = float(f"{dm.group(1)}.{dm.group(2)}")
+    else:
+        mx = re.sub(r'[^\d]', '', raw)
+        if mx:
+            g['maxWin'] = int(mx)
     if det.get('reels', '').isdigit():
         g['reels'] = int(det['reels'])
         gm = re.search(r'(\d)\s*[×x]\s*(\d)', desc)
