@@ -1,0 +1,46 @@
+{
+  "name": "HACKED Hand of Anubis",
+  "provider": "hacksaw-gaming",
+  "releaseDate": "2026-12-11",
+  "rtp": [
+    96,
+    94
+  ],
+  "volatility": "very-high",
+  "volatilityNote": "5/5",
+  "maxWinMultiplier": 10000,
+  "reels": "TODO",
+  "rows": "TODO",
+  "winLines": {
+    "type": "cluster"
+  },
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "cluster-pays",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://static-live.hacksawgaming.com/3068/{version}/index.html?language=de&channel=desktop&gameid=3068&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "demoVersionUrl": "https://static-live.hacksawgaming.com/3068/version.json",
+  "demoSource": "official-provider",
+  "demoSourceName": "Hacksaw Gaming",
+  "demoLicenseNote": "Offizielle Demo von Hacksaw Gaming, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www-live.hacksawgaming.com/casino_thumbnails/3068_hero_Background_16x9-2.jpg",
+  "thumbLogo": "https://www-live.hacksawgaming.com/casino_thumbnails/3068_logo_Logo-2.png",
+  "sourceUrls": [
+    "https://www.hacksawgaming.com/games/hacked-hand-of-anubis"
+  ],
+  "lastVerified": "2026-12-15",
+  "thumbnail": {
+    "src": "/thumbs/hacked-hand-of-anubis.webp",
+    "alt": "HACKED Hand of Anubis Spielautomat"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Zeus vs Hades POP",
+  "provider": "pragmatic-play",
+  "releaseDate": "TODO",
+  "rtp": 96.5,
+  "volatility": "TODO",
+  "maxWinMultiplier": 25000,
+  "reels": "TODO",
+  "rows": "TODO",
+  "grid": "5×3",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "free-spins",
+    "multipliers",
+    "expanding-symbols",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10zsvhdspp&websiteUrl=https%3A%2F%2Fdemogamesfree.pragmaticplay.net&jurisdiction=99&lang=de&cur=EUR",
+  "demoSource": "official-provider",
+  "demoSourceName": "Pragmatic Play",
+  "demoLicenseNote": "Offizielle Demo von Pragmatic Play, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.pragmaticplay.com/wp-content/uploads/2026/10/Zeus-vs-Hades-POP_339x180_B.png",
+  "sourceUrls": [
+    "https://www.pragmaticplay.com/en/games/zeus-vs-hades-pop/"
+  ],
+  "lastVerified": "2026-12-15",
+  "thumbnail": {
+    "src": "/thumbs/zeus-vs-hades-pop.webp",
+    "alt": "Zeus vs Hades POP Spielautomat"
+  }
+}

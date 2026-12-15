@@ -1,0 +1,41 @@
+{
+  "name": "Parthenon 2: Feast of Olympus",
+  "provider": "netent",
+  "releaseDate": "2026-12-10",
+  "rtp": 96.09,
+  "volatility": "TODO",
+  "volatilityNote": "NetEnt-Wert 7.4",
+  "maxWinMultiplier": 9432,
+  "hitRate": 4.67,
+  "reels": "TODO",
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": 0.2,
+  "maxStake": 50,
+  "features": [
+    "free-spins",
+    "cascades",
+    "multipliers",
+    "wilds",
+    "bonus-buy"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://netent.com/demo/parthenon-2-feast-of-olympus",
+  "demoSource": "official-provider",
+  "demoSourceName": "NetEnt",
+  "demoLicenseNote": "Offizielle Demo von NetEnt, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://fan-cdn.nolimitcity.com/small_parthenon_icon5_8be67f50f8.png",
+  "sourceUrls": [
+    "https://netent.com/games/parthenon-2-feast-of-olympus"
+  ],
+  "lastVerified": "2026-12-15",
+  "thumbnail": {
+    "src": "/thumbs/parthenon-2-feast-of-olympus.webp",
+    "alt": "Parthenon 2: Feast of Olympus Spielautomat"
+  }
+}
