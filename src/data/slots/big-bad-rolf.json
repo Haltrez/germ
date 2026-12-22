@@ -1,0 +1,38 @@
+{
+  "name": "Big Bad Rolf",
+  "provider": "thunderkick",
+  "releaseDate": "TODO",
+  "rtp": 94.21,
+  "volatility": "high",
+  "volatilityNote": "High",
+  "maxWinMultiplier": 10000,
+  "reels": 7,
+  "rows": "TODO",
+  "winLines": "TODO",
+  "minStake": "TODO",
+  "maxStake": "TODO",
+  "features": [
+    "multipliers",
+    "cluster-pays",
+    "wilds"
+  ],
+  "themes": [],
+  "categories": [],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g125-94&operatorId=2&playMode=demo",
+  "demoSource": "official-provider",
+  "demoSourceName": "Thunderkick",
+  "demoLicenseNote": "Offizielle Demo von Thunderkick, geladen vom öffentlichen Demo-Server des Herstellers.",
+  "demoAvailableInDE": "TODO",
+  "availableInDE": "TODO",
+  "gglOperatorSlugs": [],
+  "screenshots": [],
+  "thumbSource": "https://www.thunderkick.com/wp-content/uploads/2026/11/BANNER_RELEASEDATE-NEW_1920x1080_BBR.jpg",
+  "sourceUrls": [
+    "https://www.thunderkick.com/games/big-bad-rolf/"
+  ],
+  "lastVerified": "2026-12-22",
+  "thumbnail": {
+    "src": "/thumbs/big-bad-rolf.webp",
+    "alt": "Big Bad Rolf Spielautomat"
+  }
+}
